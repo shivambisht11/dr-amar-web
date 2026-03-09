@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-dark bg-secondary antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm transition-colors duration-300 gap-2;
+  }
+  .btn-primary {
+    @apply text-white bg-primary hover:bg-cyan-800;
+  }
+  .btn-outline {
+    @apply text-primary bg-transparent border-primary hover:bg-lightBlue;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-center text-dark mb-4;
+  }
+  .section-subtitle {
+    @apply text-lg text-gray-500 text-center max-w-3xl mx-auto mb-12;
+  }
+}
