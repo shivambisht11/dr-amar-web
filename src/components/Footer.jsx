@@ -76,7 +76,7 @@ const Footer = () => {
                         &copy; {currentYear} Dr. Amar Dermatologist Clinic. All Rights Reserved.
                     </p>
                     <p className="text-gray-600 text-xs flex items-center gap-1">
-                        Made with <FaHeart className="text-red-500" /> for healthcare
+                        Made with <FaHeart className="text-red-500" /> by Shivam
                     </p>
                 </div>
             </div>
